@@ -4,6 +4,12 @@
 
 This repository contains the companion code and numerical results for the paper by Pooya Hejazi and Masoud Sabaei, Amirkabir University of Technology.
 
+## Adaptive Widely Linear Channel Prediction Across Blocks With Pilot Reuse and Phase Errors
+
+The follow-up study adds [the two-step interference forecast and standalone comparisons](tsp/stage17/) and [the earlier timed phase-revision experiment](tsp/stage16/). Both directories contain executable code, locked designs, local timing records and paired numerical results. Each has its own replay instructions. Use the fixed tag below to reproduce the original channel-estimation paper.
+
+## Original channel-estimation study
+
 **Paper-matched version: `submission-2026-10-29-v3`.** Use the tag cited in the manuscript, rather than a future version of `main`. This repository distributes reproduction code, configurations, synthetic numerical outputs and execution instructions. Manuscript sources, bibliographies, article PDFs and review reports are maintained separately.
 
 At a fixed first circular phase moment, the complex-affine estimator B2 is unchanged while the widely-linear estimator B1 depends on the complementary moment `c = m2 - m1²`. The study separates analytic scalar ordering, finite-window moment acquisition, and synthetic network consequences. B1 is optimal within the real-affine class, not generally the unrestricted Bayesian MMSE estimator.
