@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-27T10:55:52.396087+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "radio_cores": [
+    6,
+    8,
+    10,
+    12
+  ],
+  "threads": 1,
+  "cohort": 112
+}

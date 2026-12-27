@@ -1,0 +1,12 @@
+{
+  "files": {
+    "audit/cost16.py": "0a18674a55fa18f1f24ba59328bcfabf31446fc3f9dc78e38ac9e6e33df73825",
+    "audit/test_replay15.py": "a7f8cddd9e964ea6ad5d50a4b33a3c7a4fb48a5b3470c1cae8d389316ae1f264",
+    "audit/test_wire15.py": "81ec1d4c386ff272361574188b012a27487bc1d675d0dabe5df1e01d716cd90b",
+    "code/analyze15.py": "a1b0301722d8b2493d729af2a59be1e9a8d26f3579306200bd11b25214df34d4",
+    "code/replay15.py": "912cc11ce31dab23f672220cbce1695c4b5d87290c90b6d7fcf55c27d9b7c37f",
+    "code/wire15.py": "e7650aefbf18b421e1b821ad55c26eccd3ea6a10f9edbfa279345ad377fc68c5"
+  },
+  "utc": "2026-12-27T10:58:32.988674+00:00",
+  "plan_sha": "53ddfa56d4b6668af58a4ee93964cd84503fefc972aafab8db2643f2ba7ffe1e"
+}
