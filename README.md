@@ -1,14 +1,29 @@
-# Phase-Error Shape in Widely-Linear Channel Estimation for Cell-Free Massive MIMO
+# Adaptive Widely Linear Channel Prediction Across Blocks With Pilot Reuse and Phase Errors
 
-**Pooya Hejazi is the author and maintainer of this repository.**
+**Repository author and maintainer** — [Pooya Hejazi](https://github.com/pooya-hejazi)
 
-This repository contains the companion code and numerical results for the paper by Pooya Hejazi and Masoud Sabaei, Amirkabir University of Technology.
+This repository provides the code, timing records and numerical results for the research by Pooya Hejazi and Masoud Sabaei at Amirkabir University of Technology. The paper and the code have separate authorship records.
 
-## Adaptive Widely Linear Channel Prediction Across Blocks With Pilot Reuse and Phase Errors
+## Reproduce the channel prediction results
 
-The follow-up study adds [the two-step interference forecast and standalone comparisons](tsp/stage17/) and [the earlier timed phase-revision experiment](tsp/stage16/). Both directories contain executable code, locked designs, local timing records and paired numerical results. Each has its own replay instructions. Use the fixed tag below to reproduce the original channel-estimation paper.
+Start with [the current study and its replay instructions](tsp/stage18/). After cloning the repository, run the following from the repository root with Python 3.12.
+
+```sh
+python -m pip install numpy==2.3.5
+python -B tsp/stage18/portable.py
+```
+
+| Study | Evidence |
+| --- | --- |
+| [Two-step prediction and receiver comparisons](tsp/stage18/) | Replays the rank-one experiment, checks CL and WL predictors on matched delivery schedules, and tests rank three against rank one on 32 fresh layouts. |
+| [Archived rank-one experiment](tsp/stage17/) | Prespecified comparisons with fixed whitening and matched filtering on 96 disturbed layouts, with 16 quiet controls. |
+| [Reactive receiver](tsp/stage16/) | Measures the cost of revising the current weights after a phase alarm with corrected prediction-error blocks. |
+
+Rank one improved the 40-user sum net decoding score over fixed whitening by 2.80292 bit/s/Hz (adjusted 97.5% interval [2.17131, 3.43453]). In the separate 32-layout test, the rank-three difference relative to rank one was 0.61844 bit/s/Hz (95% interval [−0.39116, 1.62804]). The latter test was inconclusive. Processing and TCP transfers were measured on one host. Forwarding between sites was modeled.
 
 ## Original channel-estimation study
+
+*Phase-Error Shape in Widely-Linear Channel Estimation for Cell-Free Massive MIMO*
 
 **Paper-matched version: `submission-2026-10-29-v3`.** Use the tag cited in the manuscript, rather than a future version of `main`. This repository distributes reproduction code, configurations, synthetic numerical outputs and execution instructions. Manuscript sources, bibliographies, article PDFs and review reports are maintained separately.
 

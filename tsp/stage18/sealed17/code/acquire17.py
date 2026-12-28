@@ -1,0 +1,81 @@
+"""Windows recording. The receiver and analysis cannot inspect an incomplete cohort."""
+from study17 import DATA,ALL,ROOT,LOCK,sha,plan,stamp,write,verify,inventory,np
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+import platform,sys
+import measure10 as meter
+import radio15
+from spatial17 import trace as capture
+from service9 import calendar,Case
+from time import perf_counter
+
+def radio_worker(core,seeds):
+    meter.pin(core)
+    for seed in seeds:
+        trace=capture(seed)
+        assert trace["ns"].shape==(3069,5) and min(trace["setup"])>0
+        with (DATA/"radio"/f"{seed}.npz").open("xb") as f:np.savez_compressed(f,**trace)
+    return len(seeds)
+
+def radio():
+    assert not list((DATA/"radio").glob("*.npz"))
+    order=[s for s,_ in plan()[::2]]
+    assert list(radio15.SEEDS)==list(ALL)
+    with ProcessPoolExecutor(max_workers=4) as ex:
+        jobs=[ex.submit(radio_worker,6+2*k,order[k::4]) for k in range(4)]
+        assert sum(j.result() for j in jobs)==112
+
+def lengths(seed):
+    if seed not in ALL:seed=plan()[0][0]
+    with np.load(DATA/"radio"/f"{seed}.npz") as r:
+        n=int(r["aps"])
+        return 64*(int(r["bins"])+n),12800+64*n
+
+def aux():
+    assert not list((DATA/"aux").glob("*.npz"))
+    meter.SEEDS=ALL
+    meter.lengths=lengths
+    meter.DIR=DATA/"aux"
+    meter.collect(False)
+
+def routing(seed):
+    with np.load(DATA/"radio"/f"{seed}.npz") as r,np.load(DATA/"aux"/f"{seed}.npz") as f:
+        cpu=calendar(seed+100000,Case(rate=10.)).cpu
+        leg=np.diff(f["packet"])[0,2]*1.e-6
+        return int(np.ceil(max(0.,cpu.time(r["setup"][0]*1.e-6)+leg+7040*.0000008+.01233-.05)*1.e6))
+
+def wire():
+    import wire15
+    assert verify(ROOT/"audit/replay_lock17.json")["plan_sha"]==sha(LOCK)
+    setup={s:routing(s) for s in ALL}
+    wire15.collect(plan(),DATA/"wire",setup=setup)
+
+def seal():
+    assert verify(ROOT/"audit/replay_lock17.json")["plan_sha"]==sha(LOCK)
+    sys.path.insert(0,str(ROOT/"audit"))
+    from test_wire15 import verify as check_wire
+    check_wire(plan(),DATA/"wire",DATA/"radio")
+    for folder,count in [("radio",112),("aux",113),("wire",224)]:
+        assert len(list((DATA/folder).glob("*.npz")))==count
+    for seed in ALL:
+        with np.load(DATA/"aux"/f"{seed}.npz") as a:
+            assert a["packet"].shape==(6144,4) and a["trigger"].shape==(3069,2,5)
+    files=[f for f in DATA.rglob("*") if f.is_file()]
+    write(ROOT/"audit/records17.json",dict(files=inventory(files),utc=stamp(),plan_sha=sha(LOCK)))
+
+if __name__=="__main__":
+    if not __debug__ or len(sys.argv)!=2 or sys.argv[1] not in ("all","radio","aux","wire","seal","baseline","transfers"):
+        raise ValueError("Run with assertions in a fresh capture directory")
+    verify()
+    steps=dict(radio=radio,aux=aux,wire=wire,seal=seal)
+    for sub in ("radio","aux","wire"):(DATA/sub).mkdir(parents=True,exist_ok=True)
+    runs={"all":list(steps),"baseline":["radio","aux"],"transfers":["wire","seal"]}
+    for name in runs.get(sys.argv[1],[sys.argv[1]]):
+        verify()
+        print(name,stamp(),flush=True)
+        a=perf_counter()
+        if name=="radio":
+            write(DATA/"host.json",dict(utc=stamp(),python=platform.python_version(),numpy=np.__version__,platform=platform.platform(),
+                                        cpu=platform.processor(),radio_cores=[6,8,10,12],threads=1,cohort=len(ALL)))
+        steps[name]()
+        print(name,"complete",round(perf_counter()-a,2),"s",stamp(),flush=True)
