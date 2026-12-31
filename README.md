@@ -1,12 +1,27 @@
-# Adaptive Widely Linear Channel Prediction Across Blocks With Pilot Reuse and Phase Errors
+# Minimax Widely Linear Estimation and Two-Step Interference Whitening With Pilot Reuse
 
 **Repository author and maintainer** — [Pooya Hejazi](https://github.com/pooya-hejazi)
 
 This repository provides the code, timing records and numerical results for the research by Pooya Hejazi and Masoud Sabaei at Amirkabir University of Technology. The paper and the code have separate authorship records.
 
-## Reproduce the channel prediction results
+## Stage 19 · Code and results
 
-Start with [the current study and its replay instructions](tsp/stage18/). After cloning the repository, run the following from the repository root with Python 3.12.
+[Browse the paper version](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/tree/tsp-stage19-v1) · [Download ZIP](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/archive/refs/tags/tsp-stage19-v1.zip) · [Results and figure guide](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/blob/433f78785a5ed2a238c0e3131db0b93533bf77d2/RESULTS_MAP_TSP.md)
+
+Tag `tsp-stage19-v1` points to [commit `433f787`](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/commit/433f78785a5ed2a238c0e3131db0b93533bf77d2). This public snapshot includes the recorded measurements, per-user and cross-AP analyses, processor and link sensitivity checks, and scripts for all ten figures. The snapshot README describes the original local packaging step.
+
+For a replay, use Python 3.12 in a clean environment and run these commands from the **extracted Stage 19 directory**.
+
+```sh
+python -m pip install -r requirements-tsp.txt
+python -B -X utf8 verify.py
+```
+
+The verifier checks the file hashes and reported results, then writes the figures to `generated/`. The final line starts with `PASS`. See [the reproduction instructions](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/blob/433f78785a5ed2a238c0e3131db0b93533bf77d2/README.md) for the full rerun and [the scope of the software license](https://github.com/pooya-hejazi/phase-error-shape-wl-cell-free-mimo/blob/433f78785a5ed2a238c0e3131db0b93533bf77d2/RIGHTS.md).
+
+## Earlier experiments on this branch
+
+For the earlier paper *Adaptive Widely Linear Channel Prediction Across Blocks With Pilot Reuse and Phase Errors*, see [the Stage 18 replay instructions](tsp/stage18/). After cloning the repository, run the following from the repository root with Python 3.12.
 
 ```sh
 python -m pip install numpy==2.3.5
