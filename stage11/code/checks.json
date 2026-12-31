@@ -1,0 +1,74 @@
+{
+  "counterexample": {
+    "t_star": 0.39022777135355646,
+    "guaranteed_gain": 0.018295371441073953,
+    "minimax_mse": 1.3150379618922594,
+    "endpoint_rule_guarantee": 0.008395061728395062,
+    "box_cases": 1024,
+    "max_box_gap": 2.7755575615628914e-17
+  },
+  "arrays": {
+    "cases": 96,
+    "max_abs_error": 7.105427357601002e-15
+  },
+  "phase_codes": {
+    "users_1_through_32": "passed",
+    "mean_condition_K32": 7.612321713191389,
+    "max_mean_condition": 7.612321713191389,
+    "unsigned_mean_condition_K32": 13230975.200089566
+  },
+  "anchors": {
+    "states": 256,
+    "max_abs_error": 1.3732700395566711e-15,
+    "joint_sum_mse": 0.8561859820713205,
+    "marginal_only_sum_mse": 0.87327285637792
+  },
+  "unknown_means": {
+    "blocks": "2-7",
+    "max_abs_error": 2.942091015256665e-15
+  },
+  "grouping": [
+    {
+      "groups": 1,
+      "designs": 1,
+      "partitions": 1,
+      "gain": 0.002354788069073792,
+      "pooling_cost": 0.03626373626373625
+    },
+    {
+      "groups": 2,
+      "designs": 1,
+      "partitions": 31,
+      "gain": 0.03635792778649921,
+      "pooling_cost": 0.0022605965463108318
+    },
+    {
+      "groups": 3,
+      "designs": 2,
+      "partitions": 90,
+      "gain": 0.037205651491365774,
+      "pooling_cost": 0.0014128728414442699
+    },
+    {
+      "groups": 4,
+      "designs": 2,
+      "partitions": 65,
+      "gain": 0.038053375196232336,
+      "pooling_cost": 0.0005651491365777074
+    },
+    {
+      "groups": 5,
+      "designs": 3,
+      "partitions": 15,
+      "gain": 0.03833594976452119,
+      "pooling_cost": 0.0002825745682888535
+    },
+    {
+      "groups": 6,
+      "designs": 3,
+      "partitions": 1,
+      "gain": 0.038618524332810045,
+      "pooling_cost": 0.0
+    }
+  ]
+}

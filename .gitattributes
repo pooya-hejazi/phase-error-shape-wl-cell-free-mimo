@@ -1,0 +1,3 @@
+# Preserve byte-for-byte records, including original line endings.
+* -text
+

@@ -1,0 +1,7 @@
+numpy==2.3.5
+numba==0.62.1
+llvmlite==0.45.1
+reportlab==4.4.9
+pypdf==6.21.4
+pillow==13.0.0
+charset-normalizer==3.5.2

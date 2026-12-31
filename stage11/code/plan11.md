@@ -1,0 +1,5 @@
+# New radio and host campaign
+
+Forty independent changed layouts 80000 through 80039 and eight unchanged controls 80040 through 80047, 3072 blocks each. Every changed stream crosses 8 and 16 blocks with drive factors 1.5 and 2 or fourfold clock speed in six randomized 512-block segments. Timing records are paired across receivers. Do not select operating points from the new scores. Keep genuine stalls. Use reserved geometries below 80000 for warmup. Keep all existing kernels, signed scoring and ten regular pilots per 200 scheduled dimensions.
+
+Assess concurrent desktop delivery by paired trials with and without a separate competing summary stream. Use empirical link measurements between physical endpoints from a publicly documented dataset and disclose their actual scope and limitations. Separate local processor and socket results from physical observations and from assumptions in the combined replay. Define controls, exposures, coupling and inference before computing comparative rates. Do not present the host as a radio network. Do not transfer other papers' radio parameters into this experiment.

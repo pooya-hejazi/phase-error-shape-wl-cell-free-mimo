@@ -1,0 +1,302 @@
+{
+  "utc": "2026-12-28T06:45:29.204813+00:00",
+  "plan": [
+    [
+      1800026,
+      0
+    ],
+    [
+      1800026,
+      1
+    ],
+    [
+      1800010,
+      1
+    ],
+    [
+      1800010,
+      0
+    ],
+    [
+      1800014,
+      1
+    ],
+    [
+      1800014,
+      0
+    ],
+    [
+      1800024,
+      0
+    ],
+    [
+      1800024,
+      1
+    ],
+    [
+      1800020,
+      1
+    ],
+    [
+      1800020,
+      0
+    ],
+    [
+      1800001,
+      0
+    ],
+    [
+      1800001,
+      1
+    ],
+    [
+      1800013,
+      1
+    ],
+    [
+      1800013,
+      0
+    ],
+    [
+      1800028,
+      0
+    ],
+    [
+      1800028,
+      1
+    ],
+    [
+      1800021,
+      0
+    ],
+    [
+      1800021,
+      1
+    ],
+    [
+      1800025,
+      1
+    ],
+    [
+      1800025,
+      0
+    ],
+    [
+      1800030,
+      1
+    ],
+    [
+      1800030,
+      0
+    ],
+    [
+      1800003,
+      0
+    ],
+    [
+      1800003,
+      1
+    ],
+    [
+      1800029,
+      1
+    ],
+    [
+      1800029,
+      0
+    ],
+    [
+      1800004,
+      0
+    ],
+    [
+      1800004,
+      1
+    ],
+    [
+      1800009,
+      1
+    ],
+    [
+      1800009,
+      0
+    ],
+    [
+      1800007,
+      0
+    ],
+    [
+      1800007,
+      1
+    ],
+    [
+      1800023,
+      0
+    ],
+    [
+      1800023,
+      1
+    ],
+    [
+      1800018,
+      1
+    ],
+    [
+      1800018,
+      0
+    ],
+    [
+      1800027,
+      0
+    ],
+    [
+      1800027,
+      1
+    ],
+    [
+      1800019,
+      1
+    ],
+    [
+      1800019,
+      0
+    ],
+    [
+      1800011,
+      1
+    ],
+    [
+      1800011,
+      0
+    ],
+    [
+      1800022,
+      0
+    ],
+    [
+      1800022,
+      1
+    ],
+    [
+      1800005,
+      0
+    ],
+    [
+      1800005,
+      1
+    ],
+    [
+      1800012,
+      1
+    ],
+    [
+      1800012,
+      0
+    ],
+    [
+      1800015,
+      0
+    ],
+    [
+      1800015,
+      1
+    ],
+    [
+      1800008,
+      1
+    ],
+    [
+      1800008,
+      0
+    ],
+    [
+      1800006,
+      0
+    ],
+    [
+      1800006,
+      1
+    ],
+    [
+      1800000,
+      1
+    ],
+    [
+      1800000,
+      0
+    ],
+    [
+      1800017,
+      0
+    ],
+    [
+      1800017,
+      1
+    ],
+    [
+      1800016,
+      1
+    ],
+    [
+      1800016,
+      0
+    ],
+    [
+      1800031,
+      0
+    ],
+    [
+      1800031,
+      1
+    ],
+    [
+      1800002,
+      1
+    ],
+    [
+      1800002,
+      0
+    ]
+  ],
+  "files": {
+    "holdout18.md": "c062fc270bffaa21129d1e6a0a4e02ef3e73105cc89c8c60b1a581eb1b96ddd8",
+    "protocol18.md": "6c6d284b65ebfc90ba0ffda0ddedf07c75edce77f91c531f513fa24c4adb0375",
+    "code/ablation18.py": "cbdd05b42d3949cc9ad2d3c938ae57765a0fc6130d2e398ef95c01939e084598",
+    "code/cost18.py": "0e812cff76229a0f8226168ad0e9407475da66d429c1951e61bba9a1e1a70bee",
+    "code/holdout18.py": "5422b45df3832a2a6951f3dc8e9f60f79a5d54e685542168cd8fab9fece476c7",
+    "code/ranks18.py": "c0825e891f61c233cdd9dffe395d7885b9b84dfd85feaf73ed7532d04044f351",
+    "code/reconstruct.py": "de67f7f6ea6efa6d7cb3319c7c83acbf7df775a5431d8a59103c3d7dc89d9c0a",
+    "sealed17/code/acquire17.py": "cc6d104ce5e883c252656937a5c06f1faa0545673094b512e69c54cd54473a01",
+    "sealed17/code/actions6.py": "b6ea602952a3bf092a122fea1dbad8bae7c1ebe1af2293fc36ae05a3054fbb4b",
+    "sealed17/code/alarms6.py": "39c592a23249cfcd0e839ae8326566255f11a2f607477c6723dfb8b2bb3ee076",
+    "sealed17/code/calibrate.py": "31b0da98599cdc60be09001e6ef8e54272a638c0b551672b02c10fa1c2188739",
+    "sealed17/code/compact7.py": "360a4304ed8c8e3a236cfaf792de082c9720deb90fb08a951984b4e110df0811",
+    "sealed17/code/continuous10.py": "0a43bcb69f26e532f9c0e84120088514d5aed06964292dcdf14ee44809218ad0",
+    "sealed17/code/continuous11.py": "1fdc03962bebe5f52c61dd9ca7316c15e3c254e8f006a2f16b1fdd32bedd83d5",
+    "sealed17/code/continuous9.py": "281c4ed3845a3e8225390203c0f4e3a925ba05e39de7acef0325c18fc1ded13e",
+    "sealed17/code/detectors.py": "e05ba818c363ef1c5f56e9dd7b8c7d883ec5bd2467c6302b1e250d32c0b73e10",
+    "sealed17/code/episode.py": "fbff0e3515e1e661f6969ac630bc78f1b18f1d94822abb9e3d3dd8d891dc2b78",
+    "sealed17/code/evidence.py": "422fe82de2153e2a990061e8c3cf724dc6cff761b16d36e642b0cafd2ad30511",
+    "sealed17/code/history6.py": "c9728894ed87fb39ee89921f2e8632d6a4b9981bb720a053f01dc7c690d4e988",
+    "sealed17/code/live/receiver7.py": "b3f36dd6ab1c67606ebc8697511a98815e7a726fa3292391f48d2ccc194241c6",
+    "sealed17/code/measure10.py": "2d45e28974dc0fc92a7100dd0c08492d32330864491e62956996651c17d45985",
+    "sealed17/code/oscillator.py": "a0592ecff9644f87313488e98e2c0d2529b68a3f1ddc941a6b48b28aa668971d",
+    "sealed17/code/radio15.py": "044cdb30cb0d5c5224ff189ecd99f22ee486990ee578397a1549d877c0f203fc",
+    "sealed17/code/rates.py": "a5d951aa4d5fb36f0cbec4bb01c2f2ca17beaa6587b5713f236ac5924bf4f207",
+    "sealed17/code/regime.py": "d51a0589bddfd8588b7fa80dcb4e496c2f077d377d86b742aa60c1f892bfed31",
+    "sealed17/code/replay17.py": "a42367dbc24fbde1a7f230ce11e40a5d1f486d24b906a84c74e805a34bfd958b",
+    "sealed17/code/residual16.py": "ef1a5b22a216a3c71ef39ab813ed9e98dfba2e31efc1fcf470e0441412277248",
+    "sealed17/code/service9.py": "9c33e509be3e43f85fd67f565eb24701cff57d1a5f2a0e46bc164bfd01ce650c",
+    "sealed17/code/spatial17.py": "c4f960797341e7d7ae8dd1598886eba62471b4318c1a1496c1ade5c4606b2ce1",
+    "sealed17/code/stream.py": "9208f99fd6aaf0277a2157a6e4cb01295ba7a3179114de7967a7619781473d8c",
+    "sealed17/code/stream7.py": "515f8f1e667c30df48bd3c7130c9b54c98484aedf207a7e2620c4977266ca1ac",
+    "sealed17/code/study17.py": "fb6794b8e86110d6119c96bce42f920c470bf246822904f4eb475922917256c3",
+    "sealed17/code/temporal.py": "47033938ec7975e5ad7eea4e364679af61cb846a62b85929d61471e44c2ba21c",
+    "sealed17/code/train5.py": "8c88da99d8b1a74960f236811dab6854e211ae964ffc36076d1cc7e7d8c487e3",
+    "sealed17/code/wire15.py": "e7650aefbf18b421e1b821ad55c26eccd3ea6a10f9edbfa279345ad377fc68c5",
+    "sealed17/protocol17.md": "720ad98bcd13c2ee4b85f248759ef1c75b4965b99b559dc0037951941d85b19a",
+    "sealed17/audit/test_wire15.py": "e4c3b6fad8dbb746b44322013299aa48a98359bfae8c90469de433694cd9304e",
+    "results/ranks18.json": "801f1138d0abe84e958a0c93367303d122e07897dda90b0c855908e677fbbcd0",
+    "results/kernels18.npz": "eaf542f9108763ad61f4c5c1965e116c53b32b8b93c85865586063a5ba16325f"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "system": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "threads": "1",
+  "timer": "perf_counter_ns",
+  "modes": [
+    "hold",
+    "clock_only",
+    "clock_gate",
+    "bank",
+    "full",
+    "path",
+    "strength",
+    "c4",
+    "c8",
+    "c16",
+    "c32"
+  ],
+  "time_columns": [
+    "local",
+    "nom",
+    "raw",
+    "merge",
+    "state",
+    "clock",
+    "bank",
+    "solve",
+    "dec",
+    "path",
+    "c4",
+    "c8",
+    "c16",
+    "c32"
+  ],
+  "setup_columns": [
+    "route",
+    "gate",
+    "base",
+    "delta",
+    "clock",
+    "stationary",
+    "c4",
+    "c8",
+    "c16",
+    "c32"
+  ]
+}
